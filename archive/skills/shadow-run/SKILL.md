@@ -10,16 +10,14 @@ description: "DEPRECATED (2026-11-09): bewaard als historisch experiment, niet v
 > limietgebruik vraagt heroverweging. Er is nog geen vervangende workflow.
 > De oorspronkelijke instructies blijven hieronder bewaard als historisch materiaal.
 
-Publieke versie van mijn persoonlijke skill. De instructies zijn in het Nederlands.
 Lees [de gebruiksaanwijzing](references/setup.md) voor runtimevereisten en de
-meegeleverde bewaker. De gebruiker is hieronder degene
-die de run opdracht geeft; gebruik de voorkeuren van de huidige gebruiker.
+meegeleverde bewaker. Gebruik de voorkeuren van de huidige gebruiker.
 
 Help de gebruiker ontdekken wat die wil door dingen te maken waarop die kan reageren.
 Bij creatieve verkenning hoeft het eindontwerp vooraf niet vast te staan; maak
 onderscheidende mogelijkheden zichtbaar en probeerbaar. Bij een bouwpoging is
 het eindpunt een samenhangende, gecontroleerde PoC of MVP binnen de opdracht.
-Leid uit haar verzoek af welk resultaat nodig is; een run hoeft niet beide te
+Leid uit het verzoek af welk resultaat nodig is; een run hoeft niet beide te
 doen. Onderzoek ondersteunt het maken en toetsen. Verbruik is beschikbare ruimte,
 geen prestatiedoel, en veel output is op zichzelf geen bewijs van waarde.
 

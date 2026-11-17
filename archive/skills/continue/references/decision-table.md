@@ -7,7 +7,7 @@
 | The user says `go` after prior assistant work or a handoff | Continue | Treat this as "continue this chat/owner-loop"; proceed unless ambiguity, risk, or approval boundaries require a narrow question |
 | The user says `yes`, `ja`, or `doe maar` after a concrete recommended/default next step | Confirm | Execute that specific proposed step inside the existing boundaries |
 | The user says `yes`, `ja`, or `doe maar` without a concrete recent proposal | Recover | Rebuild the intended next step before acting |
-| The user asks what is open, context is stale, or the next action is uncertain | Recover | Reconstruct state from thread, ledger, repo, PR/checks, and active plans |
+| the user asks what is open, context is stale, or the next action is uncertain | Recover | Reconstruct state from thread, ledger, repo, PR/checks, and active plans |
 | Required next step is in scope and low risk | Continue | Do it now |
 | Helpful next step is in scope but optional for completion | Optional | Mention briefly; do not block completion |
 | Existing workflow already defines the default | Continue | Follow it; do not ask again |
